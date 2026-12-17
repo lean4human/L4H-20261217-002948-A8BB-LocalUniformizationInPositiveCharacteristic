@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-002948-A8BB-LocalUniformizationInPositiveCharacteristic",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "1a735d904c10725feee45fd019d850e751b6c6cb672acce47898918459b73a3e",
+      "source": {
+        "revision": "273d29aeeb7686f492f5cda5dfb586fca1318395",
+        "path": "README.md",
+        "sha256": "16850c990a04cd90e202a4c5b3929f21a2298e4299c925302561c7e57e4767ea",
+        "authors": [
+          "Oscar Zariski"
+        ],
+        "locator": "Temkin, Inseparable local uniformization, arXiv:0804.1554v3, p. 2, Section 1.2(ii), and p. 3, the affine-model definition immediately before Theorem 1.3.2.",
+        "prior_credit": "Oscar Zariski introduced local uniformization and proved the characteristic-zero case. Hagen Knaf and Franz-Viktor Kuhlmann proved the prescribed-finite-set form for Abhyankar places trivial on the ground field with separable residue-field extension. Michael Temkin proved uniformization allowing finite purely inseparable extensions. The Formal Conjectures authors stated the unrestricted weak positive-characteristic problem in Lean."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every choice of the fields and valuation ring below, does there exist a finitely generated $k$-subalgebra $A\\subseteq\\mathcal{O}$ with fraction field $F$ such that the local ring $A_{\\mathfrak{p}}$ is regular, where\n$$\n\\mathfrak{p}=\\mathfrak{m}_{\\mathcal{O}}\\cap A\n$$\nis the prime ideal obtained by contracting the maximal ideal of $\\mathcal{O}$ along $A\\hookrightarrow\\mathcal{O}$?\n\nThis is the weak form of local uniformization. It asks for the existence of one affine model $\\operatorname{Spec} A$ of the given function field. The strong form also requires that $A$ contain any prescribed finite subset of $\\mathcal{O}$.",
+          "title": "The local uniformization problem in positive characteristic",
+          "value": "Formalization fixes the birational local step of resolving singularities along one valuation. It identifies the centre by ideal contraction and requires a regular local ring on a model of the original function field, also over imperfect ground fields."
+        },
+        "zh": {
+          "statement": "对下述任意一组域与赋值环，是否都存在有限生成的 $k$-子代数 $A\\subseteq\\mathcal{O}$，其分式域为 $F$，且局部环 $A_{\\mathfrak{p}}$ 是正则局部环？这里\n$$\n\\mathfrak{p}=\\mathfrak{m}_{\\mathcal{O}}\\cap A\n$$\n是沿包含映射 $A\\hookrightarrow\\mathcal{O}$ 收缩 $\\mathcal{O}$ 的极大理想得到的素理想，也就是赋值环在该仿射模型上的中心。\n\n这是局部一致化的弱形式，只要求给定函数域存在一个仿射模型 $\\operatorname{Spec} A$。强形式还要求 $A$ 包含 $\\mathcal{O}$ 中任意预先指定的有限子集。",
+          "title": "正特征下的局部一致化问题",
+          "value": "形式化明确了沿单个赋值处理奇点所需的双有理局部步骤。目标以理想收缩确定中心，要求原函数域的模型在该中心处具有正则局部环，并涵盖不完美底域。"
+        }
+      }
+    }
+  }
 }
